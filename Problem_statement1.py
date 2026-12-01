@@ -21,7 +21,6 @@ def get_vector_store(id: str) -> Chroma:
         embedding_function= embedding
     )
     if len(vector_store.get()["ids"]) == 0:
-        print("Indexing video transcript for the first time...")
         transcript_list = YouTubeTranscriptApi().fetch(video_id, languages=["en"])
         complete_text = doc_formatting(transcript_list)
 
