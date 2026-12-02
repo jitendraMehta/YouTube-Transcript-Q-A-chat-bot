@@ -22,7 +22,7 @@ def get_vector_store(id: str) -> Chroma:
     )
     if len(vector_store.get()["ids"]) == 0:
         transcript_list = YouTubeTranscriptApi().fetch(video_id, languages=["en"])
-        complete_text = doc_formatting(transcript_list)
+        complete_text = " ".join(chunk.text for chunk in transcript_list)
 
         splitter = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=200)
         chunks = splitter.create_documents([complete_text])
@@ -52,7 +52,7 @@ prompt = PromptTemplate(
     input_variables= ['context', 'question']
 )
 output = parallel_chain | prompt | llm | StrOutputParser()
-query = "summarize the video the video"
+query = "summarize the video?"
 result = output.invoke(query)
 
 print(result)
