@@ -1,0 +1,6 @@
+device_model,symptom_or_led,root_cause,troubleshooting_steps
+VoltBuds Pro,Blinking Red and Blue LED,Bluetooth pairing memory full (8 device limit reached),Place both earbuds in case with lid open and hold back button for 12 seconds until LED flashes white 3 times.
+VoltBuds Pro,Left earbud not charging,Protective yellow film on pins or dust on pogo pins,Peel off shipping film and wipe gold charging pins gently with a dry microfiber cloth. Never use alcohol.
+VoltBuds Pro,Audio cutting out outdoors,High wireless interference on LDAC codec,Open VoltGear Connect App and switch Bluetooth Codec from LDAC High-Res to AAC Standard.
+VoltBook Air 14,Amber blinking power light (3 blinks),USB-C PD charger wattage too low,Use the included 65W GaN charger in the left Thunderbolt port. Standard phone chargers will not charge the laptop.
+VoltCharge 65W,Charger feels warm and stops charging,Over-temperature safety cutoff triggered,Unplug from wall socket for 15 minutes and ensure ventilation around the adapter.

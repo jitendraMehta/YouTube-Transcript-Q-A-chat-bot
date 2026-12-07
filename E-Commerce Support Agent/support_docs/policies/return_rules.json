@@ -1,0 +1,26 @@
+{
+  "company": "VoltGear India",
+  "return_policies": [
+    {
+      "category": "Audio - In-Ear Earbuds (e.g., VoltBuds Pro)",
+      "return_window_days": 0,
+      "returnable_if_opened": false,
+      "condition": "Non-returnable once unsealed due to hygiene rules. Replacement only if Dead-on-Arrival (DOA) reported within 48 hours.",
+      "refund_mode": "Replacement only"
+    },
+    {
+      "category": "Laptops & Monitors (e.g., VoltBook Air 14)",
+      "return_window_days": 7,
+      "returnable_if_opened": false,
+      "condition": "7-day brand replacement only for hardware defects. No cash or UPI refunds after box seal is broken.",
+      "refund_mode": "Replacement only"
+    },
+    {
+      "category": "Chargers, Cables & Keyboards (e.g., VoltCharge 65W)",
+      "return_window_days": 14,
+      "returnable_if_opened": true,
+      "condition": "Must include original box, invoice, and undamaged cable.",
+      "refund_mode": "Original payment method (3-5 business days) or VoltGear Store Credit for COD orders"
+    }
+  ]
+}

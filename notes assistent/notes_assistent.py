@@ -3,11 +3,11 @@ from langchain_community.document_loaders import DirectoryLoader, TextLoader
 from langchain_core.tools import tool
 from langchain_core.messages import HumanMessage, ToolMessage 
 from langchain_chroma import Chroma
+from langchain_core.output_parsers import StrOutputParser
 
 from models import llm, embedding
 
 message = []
-persist_dir = "../RAG/notes assistent/notes_db"
 
 #Load the documents from the directory
 loader = DirectoryLoader(
